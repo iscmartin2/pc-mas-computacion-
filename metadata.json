@@ -1,0 +1,7 @@
+{
+  "name": "PC MAS COMPUTACION - Digital Solutions",
+  "description": "Professional landing page for PC MAS COMPUTACION, specializing in computer repairs, printer maintenance, mobile devices, security cameras, and IT infrastructure. Powered by Gemini for intelligent customer support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
